@@ -32,3 +32,43 @@
     background-color: rgb(94, 91, 91);
     color: azure;
 }
+
+
+#sidenav{
+    padding-top: 10px;
+    width: 200px;
+    height: 120vh;
+    position: fixed;
+    right: -200px;top: 0;
+    background: #FFD700;
+    z-index: 2;
+    transition: 1s;
+}
+nav ul li{
+    list-style: none;
+    margin: 50px 20px ;
+    color: black;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+#meno{
+    width: 40px;
+    height: 40px;
+    background: #FFD700;
+    text-align: center;
+    position: fixed;
+    right: 20px;
+    top: 10px;
+    border-radius: 3px;
+    z-index: 3;
+    cursor: pointer;
+}
+
+#meno img{
+    width: 30px;
+    margin-top: 5px;
+    margin-left: 1px;
+}
+

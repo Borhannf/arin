@@ -20,7 +20,53 @@
         </div>
     </section>
 
+    <div id="sidenav">
+        <nav>
+            <ul>
+                <li><a href="#baner">HOME</a></li>
+                <li><a href="#FEATURES">FEATURES</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#testimonial">STYLE</a></li>
+                <li><a href="#foter">MEET US</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="meno">
+        <img src="photo/pgh7.png" id="meno2">
+    </div>
+    
 
     
+<script>
+
+    var meno= document.getElementById("meno")
+    var meno2= document.getElementById("meno2")
+    var sidenav= document.getElementById("sidenav")
+
+    sidenav.style.right="-200px"
+
+    meno.onclick = function(){
+
+    if(sidenav.style.right=="-200px"){
+        sidenav.style.right ="0"
+        meno2. src= "img/pgh6.png";
+    }
+    else{
+
+        sidenav.style.right="-200px"
+        meno2. src= "img/menu.png";
+    }
+
+
+    }
+
+    var scroll = new SmoothScroll('a[href*="#"]', {
+        speed: 1000,
+        speedAsDuration: true
+    });
+
+
+    </script>
 </body>
 </html>
