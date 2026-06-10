@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ 
+#baner{
+    background:url(img/baner.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.but{
+    position:absolute;
+    top: 550px;
+    margin-left: 265px;
+    width: 400px;
+    height: 50px;
+}
+.but button{
+    position: relative;
+    background-color: none;
+    width: 45%;
+    height: 50px;
+    margin-left: 20px;
+    font-size: 18px;
+    color: rgb(137, 133, 133);
+    border: 2px solid #FFD700;
+    transition: background-color 0.5s ease-in , color 1s ease ;
+}
+.but button:hover{
+    background-color: rgb(94, 91, 91);
+    color: azure;
+}
