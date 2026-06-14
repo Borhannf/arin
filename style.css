@@ -181,3 +181,64 @@ nav ul li a{
     transform: scale(1.05);
 }
 
+
+/*testimonial*/
+
+#testimonial{
+
+    width: 100%;
+
+    padding: 70px 0;
+}
+
+
+.testiminial-ro{
+
+width: 80%;
+
+margin: auto;
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: flex-start;
+
+flex-wrap: wrap;
+
+
+
+
+
+}
+
+.testimonial-col{
+    flex-basis: 20%;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 10px 20px 3px #00968814;
+    cursor: pointer;
+    transform: translateY(7px);
+    transition:  0.5s ease;
+}
+
+.testimonial-col p{
+    font-size: 14px;
+}
+
+.user{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.user img{
+    width: 40px;
+    margin-right: 20px;
+    border-radius: 3px;
+}
+
+.testimonial-col:hover{
+    transform: translateY(-7px);
+}
