@@ -185,31 +185,17 @@ nav ul li a{
 /*testimonial*/
 
 #testimonial{
-
     width: 100%;
-
     padding: 70px 0;
 }
 
-
 .testiminial-ro{
-
-width: 80%;
-
-margin: auto;
-
-display: flex;
-
-justify-content: space-between;
-
-align-items: flex-start;
-
-flex-wrap: wrap;
-
-
-
-
-
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
 }
 
 .testimonial-col{
@@ -241,4 +227,33 @@ flex-wrap: wrap;
 
 .testimonial-col:hover{
     transform: translateY(-7px);
+}
+
+
+/*footer*/
+
+#foter{
+    padding: 100px 20px 0;
+    background: #a8a1a15d ;
+}
+.foter-ro{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.foter-left , .foter-right{
+    flex-basis: 45%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.foter-right{
+    text-align: right;
+}
+.foter-ro h1{
+    margin: 10px 0;
+}
+.foter-ro p{
+    line-height: 35px;
 }
