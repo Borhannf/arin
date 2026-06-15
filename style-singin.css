@@ -14,7 +14,23 @@
     margin-top: 140px;
     margin-left: 450px;
     display:flex;
-    transition: transform 0.6s;
+    transition: transform 0.6s ,background-color 0.5s;
+}
+.backbtn{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: white;
+    color: black;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 22px;
+    font-weight: bold;
 }
 .masterimg img{
     width: 60px;
@@ -77,4 +93,49 @@
 .help p{
     display: inline;
     margin-left: 80px;
+}
+
+.abut2{
+    margin-top: 0px;
+    margin-left: 520px;
+    font-size: 20px;
+    display: none;
+}
+.abut2 input{
+    width: 250px;
+    height: 28px;
+    border: 0px solid white;
+    margin-top: -10px;
+    border-radius: 5px;
+    font-size: 16px;
+    padding-left: 5px;
+    color: black;
+    transition: border 0.4s ease-in;
+}
+.abut2 input:hover{
+    border: 2px solid black;
+}
+.abut2 button{
+    width: 350px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-left: 40px;
+    border-radius: 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    transition: background-color 0.6s ease , color 0.4s ease , border 0.2s ease-in;
+}
+.abut2 button:hover{
+    background-color: #FFD700;
+    color:aliceblue;
+    border: 1px solid black;
+}
+.abut2 p{
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
 }
