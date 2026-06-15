@@ -3,9 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-singin.css">
     <title>Document</title>
 </head>
 <body>
     
+    <div class="backgrund">
+        <div class="master">
+            <div class="masterimg">
+            <img src="img/logo.png" alt="">
+            </div>
+            <div class="Welcom">Welcom To Back</div>
+            <div class="abut">
+                <p>Email</p>
+                <input type="text" placeholder="email">
+                <p>Password</p>
+                <input type="password" placeholder="password">
+                <button>Sing In</button>
+            </div>
+            <div class="help">
+                <p>Forgot <a href="#"><span>Password</span></a></p>
+                <p id="man">No<a href="#" ><span>Registered?</span></a></p>
+            </div>    
+        </div>
+    </div>
+
+   
+
+    <script>
+        let m = document.getElementById("man");
+        m.onclick=function(){
+            document.querySelector('.master').style.transform ='rotateY(180deg)';
+            document.querySelector('.master').style.backgroundColor ='black';
+            
+        };
+    </script>
 </body>
 </html>
